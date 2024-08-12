@@ -34,5 +34,4 @@ Para cualquier consulta o problema que pueda surgir durante el despliegue del as
 * Rol: Encargado de Soporte de Despliegues AVIA (Multicloud)
 * Whatsapp: +569 7879 2596
 
-
-![image](https://github.com/user-attachments/assets/bdb72b74-346f-42fa-a888-6fd9530d6737)
+![image](https://github.com/user-attachments/assets/bec919f0-57c0-48ff-8d34-845b46d58817)
