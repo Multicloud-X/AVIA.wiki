@@ -48,8 +48,8 @@
 
 ### Personalización de sitio
 
+13. [ ] En la distribución de Cloudfront creada, agregar una excepción nueva para el path '/*' (sin comillas).
+
 13. [ ] Descargar y modificar contenido de carpeta: [Descarga recursos web despliegue](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip)
-		`$ ./build/deploy_terraform.sh --version_tag 0.4.1-alpha3`
 		
-12. [ ] Cuando sea solicitado, establecer footer:
-	   © 2024 Avia. Multicloud-X.com All rights reserved.
+14. [ ] Subir contenido a bucket S3 llamado "chatbot-web-custom-ID_CUENTA".
