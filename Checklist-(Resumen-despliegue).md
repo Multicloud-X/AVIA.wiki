@@ -48,7 +48,7 @@
 
 ### Personalización de sitio
 
-13. [ ] Descargar y modificar contenido de carpeta: (Descarga recursos web despliegue)[https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip]
+13. [ ] Descargar y modificar contenido de carpeta: [Descarga recursos web despliegue](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip)
 		`$ ./build/deploy_terraform.sh --version_tag 0.4.1-alpha3`
 		
 12. [ ] Cuando sea solicitado, establecer footer:
