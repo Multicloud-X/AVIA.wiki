@@ -43,6 +43,7 @@ Una vez que el dominio esté registrado, crea un subdominio con el formato avia.
     - Nombre: **avia.**
     - Tipo de Registro: **NS**
     - Value: **(PEGAR lista de Name servers del subdominio)
+    - TTL: **1h** (a pesar de que la imagen diga "300s")
 ![image](https://github.com/user-attachments/assets/f76eaf24-1d6f-450e-ab63-7f478c32597c)
 
 
@@ -50,28 +51,37 @@ Una vez que el dominio esté registrado, crea un subdominio con el formato avia.
 
 
 
-Solicitar un Certificado SSL:
+#### 3. Solicitar un Certificado SSL:
 
-Navega a [AWS Certificate Manager](https://console.aws.amazon.com/acm/home) y solicita un certificado SSL para:
-avia.dominio.com
-*.avia.dominio.com
-Asegúrate de completar la validación del certificado a través de DNS en Route 53.
-4. Firma de Modelo en Bedrock
-Para habilitar las funciones avanzadas del asistente virtual AVIA, sigue estos pasos para firmar el modelo en Bedrock:
+* Ir a AWS Certificate Manager y solicitar un certificado SSL para:
+  - avia.dominio.com
+  - *.avia.dominio.com
 
-Ve a la consola de [AWS Bedrock](https://console.aws.amazon.com/bedrock/home).
-Selecciona el modelo adecuado (por ejemplo, Anthropic).
-Completa el formulario de firma utilizando los datos del cliente:
-URL: Debe ser la del cliente, no la del asistente virtual.
-Habilitar tanto para usuarios externos como internos.
-Caso de uso: "We want to deploy a chatbot".
+* Importante generar el registro en Route53
 
-#### Creación de un Bucket S3 para Terraform
+![image](https://github.com/user-attachments/assets/ebb9ff82-956b-4350-813c-093142e71c64)
+
+
+
+
+#### 4. Firma de Modelo en Bedrock
+
+![image](https://github.com/user-attachments/assets/26c3c3d8-ca7e-405d-a8fc-5333d645880d)
+
+- Para la firma de modelos Anthropic, se solicitará rellenar un formulario. Rellenar con datos del cliente.
+		- Usar URL del cliente (no del asistente virtual).
+		- Habilitar para usuarios externos e internos.
+		- En los casos de uso ingresar: **"We want to deploy a chatbot"**
+
+![image](https://github.com/user-attachments/assets/bff34e3f-2025-4156-9c90-d481862c0262)
+
+
+#### 5. Creación de un Bucket S3 para Terraform
+
 Terraform utilizará un bucket S3 para almacenar el estado de la infraestructura. Crea un bucket S3 siguiendo estos pasos:
 
-Navega a la consola de [AWS S3](https://s3.console.aws.amazon.com/s3/home).
-Selecciona "Create bucket" (Crear bucket).
-Nombra el bucket utilizando el siguiente formato:
-terraform-iac-ID_CUENTA
-Configura las opciones predeterminadas y selecciona "Create bucket" para finalizar.
+- Navega a la consola de [AWS S3](https://s3.console.aws.amazon.com/s3/home).
+- Selecciona "Create bucket" (Crear bucket).
+- Nombra el bucket utilizando el siguiente formato:
+`terraform-iac-ID_CUENTA`
 
