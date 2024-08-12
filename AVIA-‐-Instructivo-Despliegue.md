@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/bec919f0-57c0-48ff-8d34-845b46d58817)
+
+
 # 1. Home
 Bienvenido a la Wiki del Despliegue del Asistente Virtual AVIA
 
@@ -34,4 +37,3 @@ Para cualquier consulta o problema que pueda surgir durante el despliegue del as
 * Rol: Encargado de Soporte de Despliegues AVIA (Multicloud)
 * Whatsapp: +569 7879 2596
 
-![image](https://github.com/user-attachments/assets/bec919f0-57c0-48ff-8d34-845b46d58817)
