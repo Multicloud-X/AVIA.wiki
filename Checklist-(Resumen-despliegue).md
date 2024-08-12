@@ -1,9 +1,9 @@
-##### Previo:
+#### Previo:
 - Git bash (usuarios windows)
 - Terraform (actualizado)
 		`$ terraform init -upgrade`
 - AWS CLI V2
-##### Acciones en AWS
+### Acciones en AWS
 1. [ ] Regitrar Dominio (sólo si cliente no tiene dominio .com registrado)
 2. [ ] Registrar Subdominio
 3. [ ] Solicitar certificado SSL en Certificate Manager
@@ -11,7 +11,7 @@
 	5.  * .avia.asdasd.com
 4. [ ] Firma modelo en Bedrock
 5. [ ] Crear bucket S3 llamado: terraform-iac-ID_CUENTA
-##### Directorio y consola local
+### Directorio y consola local
 6. [ ] Descargar asistente y extraer localmente.
 	- versión `4.0.1-alpha3/
 	- https://us-east-1.console.aws.amazon.com/s3/buckets/mo-chat-go-artifacts-905418032146?region=us-east-1&bucketType=general&prefix=cust_installer/&showversions=false
@@ -41,6 +41,14 @@
 		`$ aws sts get-caller-identity
 		
 11. [ ] Ejecutar script de despliegue desde directorio donde se descomprimió el instalador:
+		`$ ./build/deploy_terraform.sh --version_tag 0.4.1-alpha3`
+		
+12. [ ] Cuando sea solicitado, establecer footer:
+	   © 2024 Avia. Multicloud-X.com All rights reserved.
+
+### Personalización de sitio
+
+13. [ ] Descargar y modificar contenido de carpeta: (Descarga recursos web despliegue)[https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip]
 		`$ ./build/deploy_terraform.sh --version_tag 0.4.1-alpha3`
 		
 12. [ ] Cuando sea solicitado, establecer footer:
