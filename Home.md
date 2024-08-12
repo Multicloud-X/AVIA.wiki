@@ -9,7 +9,7 @@ En esta wiki encontrarás toda la información necesaria para realizar el despli
 ####   [Home](https://github.com/Multicloud-X/AVIA/wiki)
 #### [1. Preparativos y Configuración en AWS](https://github.com/Multicloud-X/AVIA/wiki/1.-Preparativos-y-Configuraci%C3%B3n-en-AWS)
 #### [2. Despliegue con Terraform](https://github.com/Multicloud-X/AVIA/wiki/2.-Despliegue-con-Terraform)
-#### [3. Personalización y Configuración Adicional]()
+#### [3. Personalización GUI](https://github.com/Multicloud-X/AVIA/wiki/3.-Personalizaci%C3%B3n-GUI)
 #### [4. Checklist (Resumen Despliegue)](https://github.com/Multicloud-X/AVIA/wiki/4.-Checklist-(Resumen-despliegue)) 
 
 
