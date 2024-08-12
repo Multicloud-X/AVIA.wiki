@@ -1,6 +1,6 @@
 En esta sección, se explican los pasos para desplegar el asistente virtual AVIA utilizando Terraform.
 
-#### 1. Descargar y Preparar el Instalador
+### 6. Descargar y Preparar el Instalador
 
 ##### IMPORTANTE: Si se realiza más de un despliegue, cada uno debe hacerse en su propia carpeta y con su propio instalador descomprimido.
 
@@ -26,3 +26,19 @@ En esta sección, se explican los pasos para desplegar el asistente virtual AVIA
   - AGREGAR la siguiente variable: `footer="© 2024 Avia. Multicloud-X.com All rights reserved." `
 
 
+### 7. Despliegue en Terraform
+- Abrir un terminal, iniciar sesión en AWS CLI con las credenciales correspondientes del cliente. La forma más directa de hacerlo es utilizar las Access Key de la cuenta los siguientes comandos desde la consola de Git Bash:
+
+  - `$ export AWS_ACCESS_KEY_ID = <access-key-id>`
+  - `$ export AWS_SECRET_ACCESS_KEY = <secret-access-key>`
+  - `$ export AWS_SESSION_TOKEN = <session-token> # Esta variable solo es usada cuando el login es por SSO`
+  - `$ export AWS_REGION=us-east-1`
+
+- Verificar que puede consultar la información de la cuenta ejecutando el siguiente comando en el terminal:
+  - `$ aws sts get-caller-identity`
+  - El valor "Account" del output deberia ser el ID de la cuenta del despliegue.
+
+- Finalmente, ejecute en el directorio donde se descomprimió, el script de despliegue en el terminal mediante el siguiente comando, pasando el número de versión como parámetro:
+  - `$ ./build/deploy_terraform.sh --version_tag 0.4.1-alpha3`
+
+#### El proceso tomará aproximadamente 10 o 15 minutos, de presentarse algún error durante el despliegue, vuelva a ejecutar el anterior script.
