@@ -1,7 +1,6 @@
 ![image](https://github.com/user-attachments/assets/bec919f0-57c0-48ff-8d34-845b46d58817)
 
 
-# 1. Home
 Bienvenido a la Wiki del Despliegue del Asistente Virtual AVIA
 
 En esta wiki encontrarás toda la información necesaria para realizar el despliegue del asistente virtual AVIA en AWS, desde la preparación del entorno hasta la personalización final de la interfaz de usuario. Este documento está dirigido a desarrolladores y personal técnico encargado de implementar y mantener el asistente virtual.
