@@ -6,11 +6,11 @@ Bienvenido a la Wiki del Despliegue del Asistente Virtual AVIA
 En esta wiki encontrarás toda la información necesaria para realizar el despliegue del asistente virtual AVIA en AWS, desde la preparación del entorno hasta la personalización final de la interfaz de usuario. Este documento está dirigido a desarrolladores y personal técnico encargado de implementar y mantener el asistente virtual.
 
 ## Contenido:
-#### 1. [Home](https://github.com/Multicloud-X/AVIA/wiki)
-#### 2. [Checklist Despliegue (Resumen)](https://github.com/Multicloud-X/AVIA/wiki/Checklist-(Resumen-despliegue)) 
-#### 3. [Preparativos y Configuración en AWS](https://github.com/Multicloud-X/AVIA/wiki/Preparativos-y-Configuraci%C3%B3n-en-AWS)
-#### 4. Despliegue
-#### 5. Personalización y Configuración Adicional
+####   [Home](https://github.com/Multicloud-X/AVIA/wiki)
+#### [0. Checklist (Resumen Despliegue)](https://github.com/Multicloud-X/AVIA/wiki/0.-Checklist-(Resumen-despliegue)) 
+#### [1. Preparativos y Configuración en AWS](https://github.com/Multicloud-X/AVIA/wiki/1.-Preparativos-y-Configuraci%C3%B3n-en-AWS)
+#### [2. Despliegue con Terraform]()
+#### [3. Personalización y Configuración Adicional]()
 
 
 ## Requisitos Previos
